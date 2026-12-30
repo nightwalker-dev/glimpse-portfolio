@@ -88,3 +88,12 @@ This is a static site. Deploy the root directory directly to **GitHub Pages**, *
 
 This project is licensed under the [MIT License](./LICENSE) — you are free to use, modify, and publish it for your own personal or commercial portfolio as long as the copyright and license notice are included.
 
+
+---
+
+<div align="center">
+
+**Tags & Hashtags:**
+`#everythingaddyourself` `#glimpse` `#portfolio` `#github` `#javascript` `#staticsite`
+
+</div>
