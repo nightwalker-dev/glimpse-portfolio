@@ -1,0 +1,147 @@
+{
+ "from": "2026-01-01",
+ "to": "2026-11-26",
+ "fetchedAt": "2026-11-26T12:44:29.459Z",
+ "scope": "GitHub-attributed public commit contributions per repository and month",
+ "months": [
+  {
+   "month": "2026-01",
+   "top": []
+  },
+  {
+   "month": "2026-02",
+   "top": []
+  },
+  {
+   "month": "2026-03",
+   "top": []
+  },
+  {
+   "month": "2026-04",
+   "top": []
+  },
+  {
+   "month": "2026-05",
+   "top": []
+  },
+  {
+   "month": "2026-06",
+   "top": [
+    {
+     "repo": "PrinceAris11",
+     "owner": "nightwalker-dev",
+     "commits": 1
+    }
+   ]
+  },
+  {
+   "month": "2026-07",
+   "top": [
+    {
+     "repo": "T1",
+     "owner": "nightwalker-dev",
+     "commits": 5
+    },
+    {
+     "repo": "PrinceAris11",
+     "owner": "nightwalker-dev",
+     "commits": 5
+    },
+    {
+     "repo": "movies-hub",
+     "owner": "nightwalker-dev",
+     "commits": 3
+    },
+    {
+     "repo": "Shareable-Everything",
+     "owner": "nightwalker-dev",
+     "commits": 3
+    },
+    {
+     "repo": "Work-Filtered",
+     "owner": "nightwalker-dev",
+     "commits": 3
+    }
+   ]
+  },
+  {
+   "month": "2026-08",
+   "top": [
+    {
+     "repo": "EnvLoom-",
+     "owner": "nightwalker-dev",
+     "commits": 7
+    },
+    {
+     "repo": "Batch-squeeze-",
+     "owner": "nightwalker-dev",
+     "commits": 6
+    },
+    {
+     "repo": "Switchboard-the-mission-control-for-every-MCP-server-you-run",
+     "owner": "nightwalker-dev",
+     "commits": 4
+    }
+   ]
+  },
+  {
+   "month": "2026-09",
+   "top": []
+  },
+  {
+   "month": "2026-10",
+   "top": [
+    {
+     "repo": "Umt-inter-ai-portal",
+     "owner": "nightwalker-dev",
+     "commits": 23
+    },
+    {
+     "repo": "voxflow",
+     "owner": "nightwalker-dev",
+     "commits": 3
+    },
+    {
+     "repo": "samajh",
+     "owner": "nightwalker-dev",
+     "commits": 2
+    },
+    {
+     "repo": "RepoCanary",
+     "owner": "nightwalker-dev",
+     "commits": 2
+    },
+    {
+     "repo": "firefly-mini",
+     "owner": "nightwalker-dev",
+     "commits": 1
+    }
+   ]
+  },
+  {
+   "month": "2026-11",
+   "top": [
+    {
+     "repo": "flowforge",
+     "owner": "nightwalker-dev",
+     "commits": 7
+    },
+    {
+     "repo": "accessable-atlas",
+     "owner": "nightwalker-dev",
+     "commits": 6
+    },
+    {
+     "repo": "Ai-duo-Sehat-Saathi-",
+     "owner": "mabdullahab614-alt",
+     "commits": 2
+    },
+    {
+     "repo": "codeatlas",
+     "owner": "nightwalker-dev",
+     "commits": 2
+    }
+   ]
+  }
+ ]
+}

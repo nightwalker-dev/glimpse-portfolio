@@ -1,0 +1,290 @@
+{
+  "identity": {
+    "name": "Arham Ullah Amir",
+    "barTitle": "ARHAM ULLAH AMIR",
+    "terminalUser": "arham",
+    "domain": "arham.dev",
+    "tagline": "AI, security, and creative code.",
+    "github": "nightwalker-dev",
+    "storagePrefix": "arham-portfolio"
+  },
+  "about": {
+    "bio": "BS Artificial Intelligence student at UMT Lahore and hands-on builder with 2+ years of technical sales engineering experience. Building across AI/LLMs, cybersecurity, full-stack web, computer vision, and embedded hardware.",
+    "extra": "Lahore, Pakistan · AI & Creative Developer"
+  },
+  "links": [
+    {
+      "label": "Email",
+      "url": "mailto:arham2742@gmail.com"
+    },
+    {
+      "label": "ProtonMail",
+      "url": "mailto:arhamamir2233@protonmail.com"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/nightwalker-dev"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://instagram.com/itz_hidden_artist"
+    }
+  ],
+  "work": [
+    {
+      "when": "2+ years",
+      "title": "Technical Sales Engineer",
+      "org": "Affinity Engineering (Pvt.) Ltd.",
+      "where": "Lahore, Pakistan",
+      "desc": "Bridged client requirements with technical engineering solutions across industrial and software workflows."
+    },
+    {
+      "when": "09/2025 – present",
+      "title": "BS Artificial Intelligence",
+      "org": "University of Management & Technology (UMT)",
+      "where": "Lahore, Pakistan",
+      "desc": "Coursework in C++/OOP, Digital Logic Design, Calculus II (MA-103), Programming Fundamentals, and LIFE 11."
+    },
+    {
+      "when": "2024 – 2025",
+      "title": "Intermediate (Grade B)",
+      "org": "Oxford International College (OIC)",
+      "where": "Sheikhupura, Pakistan",
+      "desc": "Completed higher secondary education."
+    },
+    {
+      "when": "2022 – 2024",
+      "title": "Matriculation (Grade B+)",
+      "org": "Allied School",
+      "where": "Pakistan",
+      "desc": "Completed secondary school education."
+    }
+  ],
+  "projects": [
+    {
+      "name": "VoxFlow",
+      "tag": "AI · Voice & ML",
+      "desc": "Local AI-powered voice dictation app inspired by Wispr Flow with custom-trained speech models.",
+      "long": "VoxFlow turns natural speech into clean, polished text in real time, understanding context, punctuation, emojis, and expressions. Built with custom-trained speech models and a modern UI, running 100% locally.",
+      "githubRepo": "nightwalker-dev/voxflow",
+      "shots": [],
+      "stack": [
+        "Python",
+        "Machine Learning",
+        "Voice AI",
+        "Kaggle"
+      ],
+      "url": "https://github.com/nightwalker-dev/voxflow"
+    },
+    {
+      "name": "MediNova AI",
+      "tag": "Medical AI · Python",
+      "desc": "Open-source medical AI research platform exploring local LLMs, lab report understanding, and medical imaging ML.",
+      "long": "An open-source medical AI research platform combining local LLMs, tool-calling assistants, medical calculators, laboratory report understanding, document intelligence, medical imaging ML, and evidence-grounded web search.",
+      "githubRepo": "nightwalker-dev/medinova-ai",
+      "shots": [],
+      "stack": [
+        "Python",
+        "LLMs",
+        "Medical AI"
+      ],
+      "url": "https://github.com/nightwalker-dev/medinova-ai"
+    },
+    {
+      "name": "Switchboard",
+      "tag": "MCP · Observability",
+      "desc": "Mission control for the Model Context Protocol — self-hosted real-time observability for every AI agent tool call.",
+      "long": "Real-time observability and anomaly detection for MCP servers. Provides self-hosted visibility into every tool call AI agents make so developers can audit, monitor, and secure agentic workflows.",
+      "githubRepo": "nightwalker-dev/Switchboard-the-mission-control-for-every-MCP-server-you-run",
+      "shots": [],
+      "stack": [
+        "TypeScript",
+        "MCP",
+        "AI Safety"
+      ],
+      "url": "https://github.com/nightwalker-dev/Switchboard-the-mission-control-for-every-MCP-server-you-run"
+    },
+    {
+      "name": "RepoCanary",
+      "tag": "Security · TypeScript",
+      "desc": "Browser-only scanner revealing hidden instructions in repos (invisible Unicode, hidden HTML, agent rules, MCP configs).",
+      "long": "See what your AI coding agent sees. A zero-install, browser-only security scanner that surfaces invisible Unicode, hidden HTML comments, agent rule files, and MCP configurations with a side-by-side human-vs-AI view.",
+      "githubRepo": "nightwalker-dev/RepoCanary",
+      "shots": [],
+      "stack": [
+        "TypeScript",
+        "Security",
+        "Browser"
+      ],
+      "url": "https://github.com/nightwalker-dev/RepoCanary"
+    },
+    {
+      "name": "Firefly Mini",
+      "tag": "Cybersecurity · Python",
+      "desc": "Autonomous Cyber-Cat AI Agent and Terminal Defense Sentinel for Linux, Windows, and macOS.",
+      "long": "A cross-platform autonomous terminal defense sentinel and AI security agent built to monitor, analyze, and defend local environments.",
+      "githubRepo": "nightwalker-dev/firefly-mini",
+      "shots": [],
+      "stack": [
+        "Python",
+        "Cybersecurity",
+        "Linux"
+      ],
+      "url": "https://github.com/nightwalker-dev/firefly-mini"
+    },
+    {
+      "name": "InterAI Club",
+      "tag": "Web · Vercel",
+      "desc": "Official website for the UMT InterAI Club, built with TypeScript and deployed on Vercel.",
+      "long": "Designed and deployed the official web presence for the InterAI Club at UMT Lahore.",
+      "githubRepo": "nightwalker-dev/InterAI_Club_official_website",
+      "shots": [],
+      "stack": [
+        "TypeScript",
+        "React",
+        "Vercel"
+      ],
+      "url": "https://inter-ai-club-official-website.vercel.app"
+    },
+    {
+      "name": "CodeAtlas",
+      "tag": "AI · Code Intelligence",
+      "desc": "AI-powered repository intelligence for codebase exploration, symbol indexing, and dependency graphs.",
+      "long": "Provides codebase exploration, symbol indexing, dependency graphs, architecture visualization, and source-grounded explanations.",
+      "githubRepo": "nightwalker-dev/codeatlas",
+      "shots": [],
+      "stack": [
+        "AI",
+        "Architecture",
+        "Visualization"
+      ],
+      "url": "https://github.com/nightwalker-dev/codeatlas"
+    },
+    {
+      "name": "ORBIT",
+      "tag": "Full-Stack · AI",
+      "desc": "AI Social Media Feed Tracker built with FastAPI, React/Vite, Firebase, and Gemini/Claude APIs.",
+      "long": "LIFE 11 group project (Group 9) combining a FastAPI backend, React/Vite frontend, Firebase persistence, and Gemini/Claude LLM pipelines for tracking and analyzing social media feeds.",
+      "githubRepo": "",
+      "shots": [],
+      "stack": [
+        "FastAPI",
+        "React",
+        "Firebase",
+        "Gemini"
+      ],
+      "url": "https://github.com/nightwalker-dev"
+    },
+    {
+      "name": "Accessible Atlas",
+      "tag": "Community · Python",
+      "desc": "Community accessibility directory documenting entrances, facilities, routes, and observation confidence.",
+      "long": "Find places through the details that matter — a community-driven accessibility directory mapping entrances, facilities, and accessible routes.",
+      "githubRepo": "nightwalker-dev/accessable-atlas",
+      "more": true,
+      "shots": [],
+      "stack": [
+        "Python",
+        "Web"
+      ],
+      "url": "https://github.com/nightwalker-dev/accessable-atlas"
+    },
+    {
+      "name": "Batch Squeeze",
+      "tag": "CLI · Python",
+      "desc": "Zero-fuss CLI for batch resizing and compressing folders of images for the web with --dry-run preview.",
+      "long": "A lightweight Python CLI tool to make folders of images web-ready in a single command, with dry-run previews before applying changes.",
+      "githubRepo": "nightwalker-dev/Batch-squeeze-",
+      "more": true,
+      "shots": [],
+      "stack": [
+        "Python",
+        "CLI"
+      ],
+      "url": "https://github.com/nightwalker-dev/Batch-squeeze-"
+    },
+    {
+      "name": "Hand Gesture Tracking",
+      "tag": "Computer Vision · Canvas",
+      "desc": "Real-time hand gesture tracking web app built with MediaPipe Hands and HTML5 Canvas.",
+      "long": "Interactive browser canvas application leveraging MediaPipe Hands for low-latency, real-time hand landmark detection and gesture tracking.",
+      "githubRepo": "",
+      "more": true,
+      "shots": [],
+      "stack": [
+        "MediaPipe",
+        "JavaScript",
+        "Canvas"
+      ]
+    },
+    {
+      "name": "Fire Alarm System",
+      "tag": "Embedded · Arduino",
+      "desc": "Arduino Uno fire detection system with DHT11, MQ-2, KY-026 flame sensor, and SSD1306 OLED.",
+      "long": "DLD semester hardware project simulated in Wokwi, debugged on Kali Linux, and documented via ReportLab PDF.",
+      "githubRepo": "",
+      "more": true,
+      "shots": [],
+      "stack": [
+        "C++",
+        "Arduino",
+        "Linux"
+      ]
+    },
+    {
+      "name": "LLM & 3D Experiments",
+      "tag": "LLMs · Hugging Face",
+      "desc": "TinyLlama text-generation on Hugging Face Spaces and TripoSR image-to-3D pipeline in Google Colab.",
+      "long": "Deployed TinyLlama inference apps on Hugging Face Spaces, packaged Hugging Face expert skills, and built a TripoSR image-to-3D pipeline in Google Colab.",
+      "githubRepo": "",
+      "more": true,
+      "shots": [],
+      "stack": [
+        "Python",
+        "TinyLlama",
+        "Hugging Face"
+      ]
+    },
+    {
+      "name": "Cyber Incident Evaluator",
+      "tag": "Security · JSON",
+      "desc": "HTML evaluation tool assessing 23 network security events with AI-labeled JSON output.",
+      "long": "Interactive security triage form built to classify 23 distinct network security events into structured, AI-labeled JSON reports.",
+      "githubRepo": "",
+      "more": true,
+      "shots": [],
+      "stack": [
+        "HTML5",
+        "JavaScript",
+        "Security"
+      ]
+    },
+    {
+      "name": "The Hidden Artist",
+      "tag": "Creative · Brand",
+      "desc": "Art, photography, poetry, and AI-assisted music brand (@itz_hidden_artist).",
+      "long": "Creative studio featuring original photography, artwork, poetry, AI-assisted music ('Heart Beat Away'), AI video prompts, and visual brand identity.",
+      "githubRepo": "",
+      "more": true,
+      "shots": [],
+      "stack": [
+        "Gemini",
+        "Midjourney",
+        "Suno AI"
+      ],
+      "url": "https://instagram.com/itz_hidden_artist"
+    }
+  ],
+  "talks": [],
+  "wallRepos": [],
+  "siteStack": [
+    {
+      "name": "Vanilla JS",
+      "via": "zero-build frontend"
+    },
+    {
+      "name": "Canvas 2D",
+      "via": "intro + contribution ink"
+    }
+  ]
+}
